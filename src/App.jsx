@@ -39,6 +39,7 @@ function App() {
                 aria-label="Entrez un numero quitus"
                 defaultValue="20250726KO-108982"
                 alt="col1"
+                style={{ borderRadius: 100}}
               />
             </div>
             <div className="col-auto">
@@ -52,14 +53,16 @@ function App() {
                 defaultValue="085137475A"
                 aria-label="Entrez le NIF"
                 alt="col1"
+                style={{ borderRadius: 100}}
               />
             </div>
-            <div className="col-auto">
+           
+          </form>
+           <div className="col-auto">
               <button type="submit" class="btn btn-success mb-3">
                 <i className="bi bi-search"></i>
               </button>
             </div>
-          </form>
         </div>
 
         <div class="col-lg-6 mx-auto">
